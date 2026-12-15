@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-probe"
+version = "0.1.0"
+description = "Zero-dependency CLI to health-check and benchmark OpenAI-compatible and local LLM endpoints."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Jinsung Choi"}
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Utilities",
+]
+
+[project.scripts]
+llm-probe = "llm_probe.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["llm_probe*"]
